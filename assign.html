@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rajiv Jadon Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header>
+    <div class="logo">My Portfolio</div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-left">
+      <p class="small">Hi, I am</p>
+      <h1 class="big role animate-text">Full Stack Web Developer</h1>
+      <p class="lead">I am learning web development and creating small projects to improve.</p>
+    </div>
+
+    <div class="hero-right">
+      <img src="rajiv.png" class="avatar">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p class="about-text">I am Rajiv Jadon, a beginner frontend developer practicing HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-boxes">
+      <div class="skill-card"><h3>HTML</h3><p>Expert</p></div>
+      <div class="skill-card"><h3>CSS</h3><p>Learning</p></div>
+      <div class="skill-card"><h3>JavaScript</h3><p>Learning</p></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-list">
+
+      <!-- Only Project 1 -->
+      <div class="project-card">
+        <video autoplay loop muted playsinline class="project-video">
+          <source src="video1.mp4" type="video/mp4">
+        </video>
+        <h4>Project 1 — Demo Website</h4>
+      </div>
+
+      <!-- Only Project 2 -->
+      <div class="project-card">
+        <video autoplay loop muted playsinline class="project-video">
+          <source src="video2.mp4" type="video/mp4">
+        </video>
+        <h4>Project 2 — website </h4>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form class="contact-form">
+      <label>Name</label>
+      <input type="text">
+
+      <label>Email</label>
+      <input type="email">
+
+      <label>Message</label>
+      <textarea></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Back to Top Button -->
+  <div class="bottom-top-container">
+    <button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to Top</button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 All rights are reserved to Rajiv Jadon
+  </footer>
+
+</body>
+</html>
